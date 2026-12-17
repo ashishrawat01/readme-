@@ -109,7 +109,7 @@ A personal portfolio showcasing my skills, projects and development journey.
 
 ## 🤝 Connect With Me
 
-- 💼 GitHub: [@ashishsinghrawat09](https://github.com/ashishsinghrawat09)
+- 💼 GitHub: [@ashishsinghrawat09](https://github.com/ashishrawat01)
 - 💻 LinkedIn: [Add Your LinkedIn Profile](https://www.linkedin.com/)
 - 📧 Email: Add your professional email here
 
